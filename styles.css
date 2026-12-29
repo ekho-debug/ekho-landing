@@ -233,7 +233,7 @@ section[id]{scroll-margin-top:104px}
 .intro h2{text-align:center}
 .intro-text{text-align:center;hyphens:none}
 .intro .section-kicker{text-align:left}
-.intro-cierre{font-weight:700;font-style:italic;color:var(--accent)}
+.intro-cierre{font-size:calc(1em + 2px);font-weight:700;font-style:italic;color:var(--accent)}
 
 
 .check-list{display:flex;flex-direction:column;gap:11px}
